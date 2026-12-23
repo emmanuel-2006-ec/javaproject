@@ -22,8 +22,10 @@ public class TeachConnectServer {
         try {
 
             // Listen for connections on all network interfaces
+            int port =
+                Integer.parseInt(System.gentev().getOrDefault("PORT","8080"));
             server = HttpServer.create(
-                new InetSocketAddress("0.0.0.0", 8080),
+                new InetSocketAddress("0.0.0.0", port),
                 0
             );
 
